@@ -1,0 +1,105 @@
+# =========================
+# .NET & Visual Studio build ignores
+# =========================
+
+# Build folders
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]est[Rr]esult*/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vspscc
+*_i.c
+*_p.c
+*.ncb
+*.opendb
+*.aps
+*.pch
+*.vs/
+.vscode/
+.idea/
+
+# Backup and generated files
+*.bak
+*.tmp
+*.temp
+*.log
+
+# Publish outputs
+*.Publish.xml
+*.publishsettings
+publish/
+_PublishedWebsites/
+
+# Configurations (keep only appsettings.json)
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+
+# Packages
+*.nupkg
+*.snupkg
+packages/
+*.cache/
+.nuget/
+
+# Resharper / Rider
+_ReSharper*/
+*.DotSettings.user
+
+# Windows + VS artifacts
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.dbmdl
+
+# Rider & JetBrains
+.idea/
+*.sln.iml
+
+# Test coverage & profiling
+*.coverage
+*.coveragexml
+*.perf
+*.gpstate
+*.vsp
+*.vsps
+
+# =========================
+# WPF / GUI specifics
+# =========================
+
+# Auto-generated files
+*.g.*
+*.i.cs
+*.baml
+*.resources
+*.CacheFile
+
+# =========================
+# Git / Repo
+# =========================
+
+# Ignore local environment settings
+.env
+.env.local
+.env.development
+.env.production
+
+# Ignore any local database files
+*.mdf
+*.ldf
+
+# =========================
+# Optional keep files
+# =========================
+
+!appsettings.json
+!README.md
+!.gitignore
